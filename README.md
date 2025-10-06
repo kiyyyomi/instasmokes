@@ -1,5 +1,4 @@
-**Hi there!
-**
+**Hi there!**
 I was heavily inspired by Nartouthere’s YouTube videos, where he teaches instasmokes and includes the setpos commands in the description. However, it gets pretty annoying for me (a slightly dumb person) to keep alt-tabbing every time I want a new spawn.
 
 So, I made a config that teleports you to a random spawn whenever you press M, letting you practice much more efficiently!
@@ -16,6 +15,7 @@ Do you have any suggestions for what I should add next - please shoot me a messa
 I’m thinking about adding a “Level 2” mode - random spawns that don’t perfectly align your crosshair, so you have to adjust manually. Do you think that would add value to the learning process?
 
 **HOW TO USE:**
+
 -Place the practice config into: Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg
 
 -Launch the game and start an offline server (e.g., type map de_mirage in the console)
