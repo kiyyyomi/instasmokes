@@ -1,16 +1,41 @@
-# instasmokes
-Easy config to learn insta smokes for CS2 on mirage or ancient.
-Hi there,
-I was heavily inspired by Nartoutheres youtube videos where he teaches instasmokes and he puts the setpos commands in the description, however it is hella annoying for me (a little stupid person) to go and alt tab every time to get a new spawn so I made a config that will teleport you to a random spawn upon clicking M so you can practice much more efficiently. For now, I made Insta window smokes on Mirage and Insta red smokes on Ancient.
+Hi there!
 
+I was heavily inspired by Nartouthere’s YouTube videos, where he teaches instasmokes and includes the setpos commands in the description. However, it gets pretty annoying for me (a slightly dumb person) to keep alt-tabbing every time I want a new spawn.
 
-How to use:
-Put the practice config into:
-Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg
-Get into the game, start an offline server (map de_mirage into console)
-write exec practicemode into the console
-write practice into the console (gives sv_cheats + gives you the nades and all that)
-write instamirage or instaancient (depending on the map you chose lol)
-click m to give you random spawns in which you can throw an insta smoke. 
+So, I made a config that teleports you to a random spawn whenever you press M, letting you practice much more efficiently!
 
-Heavily recommend watching: https://www.youtube.com/watch?v=VPbEbpAg4iU and https://www.youtube.com/watch?v=K38ic2FghXo to learn if you need jumpthrow or w+jumpthrow for each smoke!
+Right now, it includes:
+
+Insta Window Smokes on Mirage
+
+Insta Red Smokes on Ancient
+
+IDEAS AND FEEDBACK
+
+Do you have any suggestions for what I should add next - please shoot me a message.
+I’m thinking about adding a “Level 2” mode - random spawns that don’t perfectly align your crosshair, so you have to adjust manually. Do you think that would add value to the learning process?
+
+HOW TO USE:
+Place the practice config into: Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg
+
+Launch the game and start an offline server (e.g., type map de_mirage in the console)
+
+Write exec practicemode into the console
+
+Write practice into the console (this gives you all the util, kicks bots, and enables sv_cheats and infinite ammo)
+
+Write instamirage or instaancient (depending on what map you are on)
+
+Press "M" to get teleported into a random spawn.
+
+Heavily recommend watching Narts videos on ancient insta smokes and mirage insta smokes (would give you a link but mods hate links here)
+
+DOWNLOAD:
+This is obviously a free config and you can download it here:
+
+https://github.com/kiyyyomi/instasmokes
+
+If you absolutely love what you see, or you just wanna make my day, you can send me some skins!
+https://steamcommunity.com/tradeoffer/new/?partner=230574129&token=GiCSTl3_
+
+Have fun learning! Feedback appreciated.
